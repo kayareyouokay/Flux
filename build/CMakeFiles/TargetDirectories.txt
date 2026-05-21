@@ -1,0 +1,3 @@
+/Users/kay/.gemini/antigravity/scratch/flux/build/CMakeFiles/flux.dir
+/Users/kay/.gemini/antigravity/scratch/flux/build/CMakeFiles/edit_cache.dir
+/Users/kay/.gemini/antigravity/scratch/flux/build/CMakeFiles/rebuild_cache.dir
